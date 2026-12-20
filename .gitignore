@@ -13,3 +13,19 @@ env/
 *.sublime-workspace
 
 trash
+# build and docs output
+.venv*/
+dist/
+docs/_build/
+cov.json
+.coverage
+
+# plans and local notes
+plans/
+.claude/plans/
+PLAN.md
+*.plan.md
+docs/superpowers/
+
+# local editor config
+.idea/
