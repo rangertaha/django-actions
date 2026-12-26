@@ -1,11 +1,7 @@
 # django-actions
 
 [![Release](https://github.com/rangertaha/django-actions/actions/workflows/release.yml/badge.svg)](https://github.com/rangertaha/django-actions/actions/workflows/release.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https://rangertaha.github.io/django-actions/coverage.json)](https://rangertaha.github.io/django-actions/)
-[![PyPI](https://img.shields.io/pypi/v/django-verb-actions)](https://pypi.org/project/django-verb-actions/)
-[![Python](https://img.shields.io/pypi/pyversions/django-verb-actions)](https://pypi.org/project/django-verb-actions/)
-[![Django](https://img.shields.io/pypi/djversions/django-verb-actions)](https://pypi.org/project/django-verb-actions/)
-[![Docs](https://img.shields.io/badge/docs-github.io-blue.svg)](https://rangertaha.github.io/django-actions/)
+[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](docs/)
 [![License](https://img.shields.io/github/license/rangertaha/django-actions)](https://github.com/rangertaha/django-actions/blob/master/LICENSE)
 
 A simple Django app that records actions, such as "alice liked admins", and a template tag that shows the latest ones.
@@ -17,7 +13,7 @@ An action is a source object, a verb and a target object. The source and target 
 * An `action_created` signal
 * A template tag, a paginated list view and admin pages
 
-Docs: https://rangertaha.github.io/django-actions/
+Docs: [docs/](docs/)
 
 ## Requirements
 
@@ -26,8 +22,10 @@ Docs: https://rangertaha.github.io/django-actions/
 
 ## Installation
 
+It is not on PyPI yet. Install it from GitHub:
+
 ```bash
-pip install django-verb-actions
+pip install git+https://github.com/rangertaha/django-actions
 ```
 
 Add `verb_actions` to `INSTALLED_APPS`, after `django.contrib.contenttypes`:

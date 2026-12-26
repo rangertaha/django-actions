@@ -39,6 +39,6 @@
 
 - Initial version.
 
-[Unreleased]: https://github.com/rangertaha/django-actions/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/rangertaha/django-actions/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rangertaha/django-actions/commits/HEAD
+[0.1.0]: https://github.com/rangertaha/django-actions/commits/HEAD
 [0.0.1]: https://github.com/rangertaha/django-actions/tree/69efe86a156e723197f3a9d5d474e7bb9689a393
